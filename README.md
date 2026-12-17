@@ -17,5 +17,9 @@ Additionally designed so that all the chips are near eachother, this is so it is
 # Schematic:
 <img width="550" height="356" alt="image" src="https://github.com/user-attachments/assets/f02e20df-0d34-4710-860d-f935e5fea98e" />
 
+# 3D View:
+<img width="966" height="752" alt="image" src="https://github.com/user-attachments/assets/45f793a5-0fb1-4c01-9cf5-94d045c1a462" />
+
+- 
 All files should be included. Have fun!
 
